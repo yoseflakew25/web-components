@@ -5,8 +5,8 @@
   "author": "Themefisher",
   "license": "MIT",
   "scripts": {
-    "dev": "node init && gulp",
-    "build": "node init && gulp build"
+    "dev": "gulp",
+    "build": "gulp build"
   },
   "dependencies": {
     "browser-sync": "^2.27.10",
